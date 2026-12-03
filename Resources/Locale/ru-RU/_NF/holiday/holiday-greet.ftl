@@ -1,7 +1,6 @@
 ## Holiday Names
-
-holiday-name-frontier-birthday = Birthday of Frontier Station
+holiday-name-frontier-birthday = День создания Frontier Station
 
 holiday-custom-frontier-birthday =
-    It's Frontier Station's birthday!
-    Thanks for helping make Frontier what it is.
+    Это День Основания Frontier Station's!
+    Спасибо что помогаете делать Frontier таким, какой он есть сейчас.
